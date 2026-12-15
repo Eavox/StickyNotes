@@ -19,8 +19,8 @@ preview**, plain-JSON **portable storage**, and **Linux support**.
 
 ## Features
 
-- **One frameless window per note**, with its own taskbar button and hover
-  preview on Windows. The header is coloured when the note is selected and
+- **One frameless window per note**, grouped under one taskbar button on Windows with a hover
+  preview per note. The header is coloured when the note is selected and
   shrinks to a thin line when it is not.
 - **Any colour you want.** Five presets, and a rainbow cell in the `...` menu
   that opens a picker (72-colour palette, RGB sliders, hex field, system
@@ -112,9 +112,9 @@ to `stickynotes.log` in the data folder.
 
 ## How it works
 
-Each open note runs in its **own process**, which is what gives every note a
-separate taskbar button on Windows 11 (an approach that proved far more
-reliable than the window-property APIs). `StickyNotes.exe` without arguments
+Each open note runs in its **own process**, which keeps notes independent (a crash in one
+does not affect the others). They all share one taskbar identity, so Windows
+stacks them under a single button. `StickyNotes.exe` without arguments
 starts or raises one process per open note; processes coordinate through the
 shared JSON file (locked, atomic writes) and tiny files in the `run` folder.
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- All notes now stack under a single Windows taskbar button, with one preview per note.
+
 ## 1.0.0
 
 First public release.

@@ -37,10 +37,13 @@ def setup_logging():
     sys.excepthook = lambda *exc: log.critical("Uncaught exception", exc_info=exc)
 
 
-def app_user_model_id(note_id):
-    """Windows taskbar identity of a note: one distinct button per note."""
-    safe = "".join(c for c in str(note_id) if c.isalnum())[:16]
-    return "StickyNotes.Note." + safe
+APP_USER_MODEL_ID = "StickyNotes.App"
+
+
+def app_user_model_id(_note_id=None):
+    """Windows taskbar identity shared by every note process: all notes stack
+    under one taskbar button, with one preview per note on hover."""
+    return APP_USER_MODEL_ID
 
 
 def spawn_note(note_id, near=None):

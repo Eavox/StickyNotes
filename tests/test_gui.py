@@ -262,12 +262,10 @@ class TestArgs(unittest.TestCase):
         self.assertEqual(app_mod.parse_args(["--note", "abc", "--near", "1,2"]), ("abc", None))
         self.assertEqual(app_mod.parse_args(["--bogus"]), (None, None))  # never exits
 
-    def test_aumid_is_distinct_and_valid(self):
-        ids = {app_mod.app_user_model_id(i) for i in ("a" * 32, "b" * 32, "c-d_e")}
-        self.assertEqual(len(ids), 3)
-        for aumid in ids:
-            self.assertTrue(all(c.isalnum() or c == "." for c in aumid))
-            self.assertLess(len(aumid), 128)
+    def test_aumid_is_shared_so_notes_stack(self):
+        self.assertEqual(app_mod.app_user_model_id("a" * 32), app_mod.app_user_model_id("b" * 32))
+        aumid = app_mod.app_user_model_id("x")
+        self.assertTrue(all(c.isalnum() or c == "." for c in aumid))
 
 
 if __name__ == "__main__":

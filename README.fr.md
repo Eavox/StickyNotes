@@ -14,8 +14,8 @@ aperçu en direct**, un stockage **JSON portable** et la **compatibilité Linux*
 
 ## Fonctionnalités
 
-- **Une fenêtre sans cadre par note**, avec son propre bouton de barre des
-  tâches et son aperçu au survol sous Windows. L'en-tête est coloré quand la
+- **Une fenêtre sans cadre par note**, regroupées sous un seul bouton de barre des
+  tâches sous Windows, avec un aperçu par note au survol. L'en-tête est coloré quand la
   note est sélectionnée, et se réduit à une fine ligne sinon.
 - **N'importe quelle couleur.** Cinq couleurs prédéfinies et une case
   arc-en-ciel dans le menu `...` qui ouvre un sélecteur (palette de 72 couleurs,
