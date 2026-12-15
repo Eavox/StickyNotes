@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stickynotes"
+version = "1.0.0"
+description = "A lightweight, open-source sticky-notes app inspired by Windows Sticky Notes (Windows & Linux)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["pillow>=9.0"]
+keywords = ["sticky notes", "notes", "tkinter", "desktop"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Desktop Environment",
+]
+
+[project.gui-scripts]
+stickynotes = "stickynotes.app:main"
+
+[tool.setuptools]
+packages = ["stickynotes"]
+
+[tool.setuptools.package-data]
+stickynotes = ["assets/*"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["UP015", "UP031", "SIM105", "SIM108"]

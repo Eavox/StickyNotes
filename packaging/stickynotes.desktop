@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Sticky Notes
+Comment=Lightweight sticky notes
+Exec=stickynotes
+Icon=stickynotes
+Terminal=false
+Categories=Utility;

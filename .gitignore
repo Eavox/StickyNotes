@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+build_tmp/
+dist/
+.venv/
+.ruff_cache/
+
+# Build output
+_internal/
+*.exe
+*.zip
+
+# User data (never commit personal notes)
+sticky_notes.json
+sticky_notes.json.bak
+sticky_notes.json.lock
+stickynotes.log*
+run/
+portable
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
