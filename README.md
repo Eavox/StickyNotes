@@ -1,6 +1,5 @@
 # Sticky Notes
 
-[![CI](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/ci.yml)
 ![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-blue)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -70,8 +69,8 @@ notes to the front instead of opening copies.
 ### From source (Windows and Linux)
 
 ```bash
-git clone https://github.com/OWNER/REPO.git
-cd REPO
+git clone <this-repository-url> sticky-notes
+cd sticky-notes
 pip install -r requirements.txt     # Pillow, for JPEG/WebP images
 python -m stickynotes
 ```
